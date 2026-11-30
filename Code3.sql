@@ -12,10 +12,6 @@ WHERE HIREDATE LIKE '%81' OR HIREDATE LIKE '%82';
 SELECT TO_CHAR(HIREDATE, 'DDth "of" Month, YYYY') FROM Emp;
 
  
-
-
-
-
 -- Q25. Concatenate the name and job of the employees in a single column in the Emp table.
 SELECT ENAME || ' ' || JOB FROM Emp;
 
