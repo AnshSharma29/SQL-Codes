@@ -6,6 +6,7 @@ UPDATE Emp SET SAL = 2000, DEPTNO = 20 WHERE ENAME = 'SMITH';
 
 -- Q23. Display all the employees who are hired in the year 1981 and 1982.
 SELECT ENAME FROM Emp
+
 WHERE HIREDATE LIKE '%81' OR HIREDATE LIKE '%82';
 
 -- Q24. Display the hiredate of the employees in the format 2nd of March, 2026 (DD"th" "of" Month, YYYY).
