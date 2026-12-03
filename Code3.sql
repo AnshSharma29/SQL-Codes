@@ -12,7 +12,6 @@ WHERE HIREDATE LIKE '%81' OR HIREDATE LIKE '%82';
 -- Q24. Display the hiredate of the employees in the format 2nd of March, 2026 (DD"th" "of" Month, YYYY).
 SELECT TO_CHAR(HIREDATE, 'DDth "of" Month, YYYY') FROM Emp;
 
- 
 -- Q25. Concatenate the name and job of the employees in a single column in the Emp table.
 SELECT ENAME || ' ' || JOB FROM Emp;
 
@@ -30,3 +29,4 @@ SELECT INSTR(ENAME, 'S', 1, 2) FROM EMP;
  
 -- Q30. Display all the names in the Emp table in lowercase letters.
 SELECT LOWER(ENAME) FROM EMP;
+
