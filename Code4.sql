@@ -1,18 +1,10 @@
-Q31. Remove the letter 'S' from the right hand side of the names in the Emp table.
+-- Q31. Remove the letter 'S' from the right hand side of the names in the Emp table.
 SELECT RTRIM(ENAME, 'S') FROM EMP;
 
- 
-
-
-
-
-Q32. Display the hiredates of employees in the format: Second March of 1982 (DD Month "of" YYYY).
+-- Q32. Display the hiredates of employees in the format: Second March of 1982 (DD Month "of" YYYY).
 SELECT TO_CHAR(HIREDATE, 'DDspth Month "of" YYYY') FROM EMP;
 
- 
-
-
-Q33. (Translate function) Translate the digits of a number using a mapping, using the dual table.
+-- Q33. (Translate function) Translate the digits of a number using a mapping, using the dual table.
 SELECT TRANSLATE(7671234, 234567890, 'BCDEFGH') FROM dual;
 -- Output: GFG1BCD
 The TRANSLATE function is used for encryption and decryption.
