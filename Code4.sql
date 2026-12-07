@@ -11,12 +11,6 @@ The TRANSLATE function is used for encryption and decryption.
 
  
 
-
-
-
-
-
-
 Q34. In the Emp table, convert each name to the next character (using the translate function).
 SELECT TRANSLATE(ENAME,
                  'ABCDEFGHIJKLMNOPQRSTUVWXYZ',
