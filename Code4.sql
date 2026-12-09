@@ -29,3 +29,4 @@ UPDATE EMP SET JOB = DECODE(JOB,
                             'SALESMAN', 'MARKETING EXECUTIVE',
                             'CLERK', 'OFFICER',
                             JOB);
+
