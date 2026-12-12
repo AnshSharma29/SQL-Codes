@@ -32,7 +32,7 @@ UPDATE EMP SET JOB = DECODE(JOB,
 
 
 
-Q36. Using the decode function, change the name of the employees Jones to Johnny and Smith to Smudge. Rest of the names should remain the same.
+-- Q36. Using the decode function, change the name of the employees Jones to Johnny and Smith to Smudge. Rest of the names should remain the same.
 UPDATE EMP SET ENAME = DECODE(ENAME,
                               'JONES', 'JOHNNY',
                               'SMITH', 'SMUDGE',
