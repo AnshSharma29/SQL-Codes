@@ -69,7 +69,7 @@ WHERE p.pat_id IN (101, 102, 103);
 
 
 
-Q40. Find the area of a circle (area = πr²) using variables and constants. Store the result in a table.
+-- Q40. Find the area of a circle (area = πr²) using variables and constants. Store the result in a table.
 CREATE TABLE results (radius NUMBER, area NUMBER);
 DECLARE
   pi CONSTANT NUMBER(14,2) := 3.14;
