@@ -56,7 +56,7 @@ WHERE d.doc_id IN (2, 3);
 
  
 
-Q39. Find the treating doctor's name, the disease, and the patient ID specifically for the patients whose IDs are 101, 102, or 103.
+-- Q39. Find the treating doctor's name, the disease, and the patient ID specifically for the patients whose IDs are 101, 102, or 103.
 SELECT d.doc_name, p.disease, p.PAT_ID
 FROM Doctor d
 JOIN Patient p ON d.doc_id = p.doc_id
