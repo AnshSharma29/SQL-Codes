@@ -40,7 +40,7 @@ UPDATE EMP SET ENAME = DECODE(ENAME,
 
  
 
-Q37. List the names of all doctors along with the names of the patients they are treating. (Or simply: show which doctor is treating which patient.)
+-- Q37. List the names of all doctors along with the names of the patients they are treating. (Or simply: show which doctor is treating which patient.)
 SELECT d.doc_name, p.pat_name
 FROM Doctor d
 JOIN Patient p ON d.doc_id = p.doc_id;
@@ -48,7 +48,7 @@ JOIN Patient p ON d.doc_id = p.doc_id;
  
 
 
-Q38. Retrieve the doctor's ID and name, along with the patient's name and disease, for all patients who are being treated by doctors with an ID of 2 or 3.
+-- Q38. Retrieve the doctor's ID and name, along with the patient's name and disease, for all patients who are being treated by doctors with an ID of 2 or 3.
 SELECT d.doc_id, d.doc_name, p.pat_name, p.disease
 FROM Doctor d
 JOIN Patient p ON d.doc_id = p.doc_id
