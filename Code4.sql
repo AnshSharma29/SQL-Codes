@@ -47,7 +47,6 @@ JOIN Patient p ON d.doc_id = p.doc_id;
 
  
 
-
 -- Q38. Retrieve the doctor's ID and name, along with the patient's name and disease, for all patients who are being treated by doctors with an ID of 2 or 3.
 SELECT d.doc_id, d.doc_name, p.pat_name, p.disease
 FROM Doctor d
@@ -55,7 +54,6 @@ JOIN Patient p ON d.doc_id = p.doc_id
 WHERE d.doc_id IN (2, 3);
 
  
-
 -- Q39. Find the treating doctor's name, the disease, and the patient ID specifically for the patients whose IDs are 101, 102, or 103.
 SELECT d.doc_name, p.disease, p.PAT_ID
 FROM Doctor d
@@ -77,5 +75,7 @@ BEGIN
   DBMS_OUTPUT.PUT_LINE('area is ' || area);
 END;
 /
+
+
 
 
