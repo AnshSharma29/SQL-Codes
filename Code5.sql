@@ -1,4 +1,4 @@
-Q41. Change the salary of the employee 7369 by 10% (increase) if the salary is >= 2000, otherwise give 5% increment. If no employee is found, display 'no such employee'.
+-- Q41. Change the salary of the employee 7369 by 10% (increase) if the salary is >= 2000, otherwise give 5% increment. If no employee is found, display 'no such employee'.
 DECLARE
   a Emp.Sal%TYPE;
 BEGIN
