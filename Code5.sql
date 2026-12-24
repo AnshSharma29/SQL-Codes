@@ -34,7 +34,7 @@ END;
  
 
 
-Q43. (FOR loop) Display the area of a circle for radius values 1 to 7.
+-- Q43. (FOR loop) Display the area of a circle for radius values 1 to 7.
 DECLARE
   pi CONSTANT NUMBER(4,2) := 3.14;
   radius NUMBER(5);
