@@ -15,7 +15,7 @@ END;
 /
 
  
-Q42. (Simple loop) Display the area of a circle for increasing radius values, starting from 3, until the area exceeds 100.
+-- Q42. (Simple loop) Display the area of a circle for increasing radius values, starting from 3, until the area exceeds 100.
 DECLARE
   pi CONSTANT NUMBER(4,2) := 3.14;
   radius NUMBER(5);
