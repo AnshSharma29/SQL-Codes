@@ -51,7 +51,7 @@ END;
 
  
 
-Q44. (Cursor) Pick the radius values from radius_table one by one (table: radius_table, column: radius) and display the area of the circle for each.
+-- Q44. (Cursor) Pick the radius values from radius_table one by one (table: radius_table, column: radius) and display the area of the circle for each.
 DECLARE
   pi CONSTANT NUMBER(4,2) := 3.14;
   area NUMBER(5);
